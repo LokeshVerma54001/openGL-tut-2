@@ -1,0 +1,35 @@
+[33m35a7ef3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m git fix
+[33m2368cb6[m added git ignore
+[33mc331e19[m Assimp model loading working
+[33me13fed5[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Multiple Lights Scene
+[33ma7a4ce9[m Spotlight Lighting Caster
+[33m05a4e1e[m Point Lighting with distance calculation
+[33m05e7a4f[m Directional Light Caster
+[33m1e229ce[m Specular Lighting map
+[33m1569021[m Diffuse Lighting Map
+[33md12dde2[m Materials chapter done
+[33md310998[m Gourand Lighting - calculates light values at vertex instead of fragments
+[33m495469b[m Exercise - View space Phong Lighting
+[33mb0cedae[m Phong Lighting implementation
+[33madf00f8[m Camera Class implemented
+[33m3362535[m Free roam fly cam implemented
+[33m87384fb[m Camera rotates around the object, while looking at it
+[33md285ff3[m Multiple Cubes and Exercise completed
+[33m4ae95b7[m Coordinate system|| 3D cube rendering|| Updated Shader Class
+[33m7f3e7ee[m transform exercise done
+[33m8c5460a[m transformation chapter completed
+[33m84f3fd9[m texture mixing exercise completed
+[33m1ff2dac[m combining texture - bug fix
+[33m35c7c19[m combining two different textures
+[33mafa13ff[m Textures
+[33mf92e0ac[m shaders exercises implimentation
+[33m4998794[m Shader Class/fragment shader bug fixes
+[33mef6ba46[m Shader class implementation
+[33m40d0120[m Fragment Interpolation
+[33mf27d9d6[m shaders uniforms and passing values
+[33mc1aaa01[m using two different fragment shaders
+[33m7bd25aa[m drawing two different triangles using two unique VAOs and VBOs
+[33m0fc7c4f[m hello square! - introdunction to EBO
+[33mfbf41f1[m hello triangle - vertex and fragment shader compilation, VAO and VBO logic
+[33m64311b5[m hello window
+[33m3dd18e2[m Add README.md.
